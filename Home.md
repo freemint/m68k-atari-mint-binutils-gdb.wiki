@@ -1,4 +1,4 @@
-This is the source repository for [binutils](https://www.gnu.org/software/binutils/) and [GDB](https://sourceware.org/gdb/) for the m68k-atari-mint target.
+This is the source repository of [binutils](https://www.gnu.org/software/binutils/) and [GDB](https://sourceware.org/gdb/) for the m68k-atari-mint target.
 
 Main website: [Vincent Rivière's m68k-atari-mint cross-tools](http://vincent.riviere.free.fr/soft/m68k-atari-mint/)
 
